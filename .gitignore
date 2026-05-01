@@ -1,0 +1,19 @@
+# created by virtualenv automatically
+*# Exclude Python byte code and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Exclude virtual environment directory
+.venv/
+
+# Exclude PyCharm configuration and project files
+.idea/
+
+# Exclude data files and datasets
+data/
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.joblib
